@@ -28,6 +28,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 | E03 | Architecture comparison | 15 epochs complete; epoch 12 selected: 96.2725% accuracy, 96.3215% macro-F1, 99.1645% variety accuracy, age MAE 1.6000 days; 20,204,389 parameters. [Results](experiment_E03_training.md), commit 581427f. | Training complete |
 | E03.1 | Validation diagnostics | Reload epoch 12, assess per-class metrics, calibration and auxiliary baselines. [Script](../experiments/e03/validation_diagnostics.py), commit 86d6b87. | Awaiting execution |
 
+| R02 | Checkpoint recovery | Following Kaggle working-directory loss, uploaded local best.pt independently hashed: 9,162,251 bytes; SHA-256 5d3ded00ff838a50befbc5dcf7e37bcf84a9135dd4246559380a2f54e2918f16 exactly matches E01 epoch 15. E02/E03 recovery pending. | E01 recovered |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
