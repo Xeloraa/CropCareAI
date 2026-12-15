@@ -1,0 +1,28 @@
+# Research and engineering log
+
+This log indexes the development of CropCare AI V2. Each entry records the research objective, implementation, evidence, interpretation, and the next engineering decision. Detailed experiment records and commit references form the evidence base for the report and portfolio.
+
+## 2026-12-15
+
+| ID | Activity | Evidence / outcome | Status |
+| --- | --- | --- | --- |
+| R01 | Historical source recovery | Checkpoint 05 and Experiment 01 notebook retrieved; Checkpoints 01–04 located in the project library. | Recovered baseline |
+| A01 | Architecture and research design | Perception, multi-task inference, evidence fusion, calibration, adaptive observation acquisition and agricultural decision support; [architecture](architecture.md), commit 436d9ae. | Proposed architecture |
+| G01 | Repository initialization and source import | Private CropCareAI repository; model, audit, training pipeline, dependency specification and initial tests committed. Training commit 179e86c; README update a84d912. | Partial import |
+| V01 | Software verification | Local checkpoint history records seven passing backend tests and a synthetic integration test of 120 images, ten classes and one epoch, including evaluation/export/checkpoint reload. Test code commit 11edacf. | Recorded verification; repository equivalence/CI pending |
+| DA01 | Metadata audit | 10,407 labelled records, ten categories, ten varieties; class ratio 5.23; ADT45 accounts for 67.2%; see [DA01](dataset_audit_DA01.md), commit ece3d1f. | Recorded |
+| K01 | Kaggle input setup | Operator notebook located the official competition training metadata and images, both counting 10,407. | Dataset access confirmed |
+| DA02 | Decode and exact duplicate audit | Operator-reported Kaggle output: 10,407 successful decodes, 10,333 distinct SHA-256 hashes, 72 duplicate groups, 74 redundant copies, zero conflicting disease-label groups. See [DA02](dataset_audit_DA02.md), commit 5f325fe. | Recorded |
+| DA03 | Perceptual candidate search | Proposed 64-bit DCT pHash, Hamming threshold 4, five disjoint hash bands and exact-duplicate variety/age consistency check. | Awaiting operator output |
+| DA04 | Experimental partitioning | Group exact duplicates and reviewed perceptual candidates before allocating training, validation and held-out subsets; assess available plant/site grouping. | Planned |
+
+## Evidence retention
+
+Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
+
+## Report and portfolio cross-reference
+
+- Research motivation and architecture: A01.
+- Data provenance, distributions and quality: DA01–DA04.
+- Implementation and reproducibility: R01, G01, V01, K01.
+- Subsequent experiments: model comparisons, calibration, robustness, adaptive observation acquisition, efficiency and application integration.
