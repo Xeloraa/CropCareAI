@@ -14,7 +14,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 | K01 | Kaggle input setup | Operator notebook located the official competition training metadata and images, both counting 10,407. | Dataset access confirmed |
 | DA02 | Decode and exact duplicate audit | Operator-reported Kaggle output: 10,407 successful decodes, 10,333 distinct SHA-256 hashes, 72 duplicate groups, 74 redundant copies, zero conflicting disease-label groups. See [DA02](dataset_audit_DA02.md), commit 5f325fe. | Recorded |
 | DA03 | Perceptual candidate search | 10,333 representatives; 2,829 candidate pairs, 100 cross-label pairs, zero exact-duplicate metadata conflicts. DCT pHash, Hamming threshold 4; see [DA03](dataset_audit_DA03.md), commit 3c788fd. | Recorded |
-| DA04 | Experimental partitioning | Analyse candidate-graph components and review mixed-label examples before freezing group-aware partitions. | In progress |
+| DA04.1 | Similarity graph analysis | 10,333 vertices, 2,829 edges, 8,461 components; 931 multi-image components containing 2,803 images; largest 26; 23 mixed-label components. Histogram arithmetic verified. See [DA04.1](dataset_audit_DA04_1.md), commit bfe538d. | Recorded |
+| DA04.2 | Group-aware partitioning | Conservative component grouping, visual candidate review, reproducible provisional 70/15/15 split and leakage checks. | In progress |
 
 ## Evidence retention
 
