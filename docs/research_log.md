@@ -24,7 +24,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 | E01.4 | Class-level and selective prediction review | Uploaded JSON inspected: 1,474/1,556 correct; 82 errors; downy mildew F1 84.04%; calibrated 0.90 threshold accepts 1,345 with 1,329 correct and defers 66/82 errors. [Diagnostics](experiment_E01_diagnostics.md), commit e7fe48e. | Complete |
 | E02 | Multi-task comparison | 15 epochs complete; selected epoch 14: accuracy 95.1799%, macro-F1 94.7110%, variety accuracy 97.1722%, age MAE 2.249412 days. [Training results](experiment_E02_training.md), commit ae6a779. | Training complete |
 | E02.1 | Validation diagnostics | Operator-reported checkpoint reload: 95.1799% accuracy, 94.7110% macro-F1; T=1.318226; ECE 0.025148 to 0.008234; variety 97.1722% vs majority 68.6375%, age MAE 2.2494 vs median 7.2217 days. [Results](experiment_E02_calibration.md), commit 1f9d0a2. | Aggregate results recorded |
-| E02.2 | Class and selective prediction review | Inspect full E02 diagnostic JSON, compare with E01, then proceed to architecture comparison. | Next |
+| E02.2 | Class and selective prediction review | Uploaded diagnostics verified: 1481/1556 correct, downy mildew F1 89.89%, blast F1 92.54%; at .90 threshold accepts 1370 with 1349 correct. [Review](experiment_E02_diagnostics.md), commit 01cb641. | Complete |
+| E03 | Architecture comparison | Compare EfficientNetV2-S with MobileNetV2 under matched S01 pilot conditions. | Next |
 
 ## Evidence retention
 
