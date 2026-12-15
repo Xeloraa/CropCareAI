@@ -32,6 +32,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | R03 | E02 checkpoint regeneration | Operator-reported seed-42 recovery run completed all 15 epochs; console metrics match original at displayed precision. Selected epoch 14 accuracy 0.9517994858611826 and macro-F1 0.9471096807399363 exactly reproduce original diagnostic metrics. Regenerated checkpoint digest and archive retention pending. | Retraining complete |
 
+| R04 | E03 checkpoint regeneration | Operator-reported recovery run completed 15 epochs; all displayed learning metrics match the original seed-42 run. Epoch 12 selected; accuracy 0.9627249357326478, macro-F1 0.9632149400593937, variety accuracy 0.9916452442159382, age MAE 1.600034080623422 days and disease loss 0.17900071996515546 exactly reproduce original reported values. Runtime and peak memory vary slightly. Checkpoint digest and backup retention pending. | Retraining complete |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
