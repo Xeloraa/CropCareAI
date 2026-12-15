@@ -19,7 +19,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 | DA04.3 | Candidate review and manifest freeze | Ten-pair visual review; uploaded manifest independently verified: checksum, 10,333 unique IDs, 8,461 components, zero group overlap, matching class totals. S01 frozen. See [DA04.3](dataset_audit_DA04_3.md), commit ddca1b1. | Complete |
 | E01.0 | GPU environment configuration | Operator output: Python 3.13.16, PyTorch 2.11.0+cu130, torchvision 0.26.0+cu130, CUDA available, two Tesla T4 GPUs (14.56 GiB reported per device). | Recorded |
 | E01.1 | Training integration preflight | Operator-reported S01 checksum verification, ImageNet V2 initialization, input [32,3,224,224], output [32,10], loss 2.281918525695801; forward/backward and optimizer step passed. | Complete |
-| E01.2 | Disease-only baseline | 15 epochs, batch 32, AdamW 1e-4, unweighted cross-entropy, single T4, seed 42, S01. Select by validation macro-F1; preserve test partition for final evaluation. [Training script](../experiments/e01/train_baseline.py), commit c6abfb8. | Awaiting execution |
+| E01.2 | Disease-only baseline | Operator-reported 15 epochs; selected epoch 15, validation accuracy 94.7301%, macro-F1 94.2368%, training loss 0.0411947, validation loss 0.2127929. [Training results](experiment_E01_training.md), commit 2c91a6b. | Training complete |
+| E01.3 | Validation diagnostics | Reload selected checkpoint, verify validation metrics, compute class and calibration diagnostics and fit temperature using validation only. [Script](../experiments/e01/validation_diagnostics.py), commit 5184bb0. | Awaiting execution |
 
 ## Evidence retention
 
