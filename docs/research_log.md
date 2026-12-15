@@ -13,8 +13,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 | DA01 | Metadata audit | 10,407 labelled records, ten categories, ten varieties; class ratio 5.23; ADT45 accounts for 67.2%; see [DA01](dataset_audit_DA01.md), commit ece3d1f. | Recorded |
 | K01 | Kaggle input setup | Operator notebook located the official competition training metadata and images, both counting 10,407. | Dataset access confirmed |
 | DA02 | Decode and exact duplicate audit | Operator-reported Kaggle output: 10,407 successful decodes, 10,333 distinct SHA-256 hashes, 72 duplicate groups, 74 redundant copies, zero conflicting disease-label groups. See [DA02](dataset_audit_DA02.md), commit 5f325fe. | Recorded |
-| DA03 | Perceptual candidate search | Proposed 64-bit DCT pHash, Hamming threshold 4, five disjoint hash bands and exact-duplicate variety/age consistency check. | Awaiting operator output |
-| DA04 | Experimental partitioning | Group exact duplicates and reviewed perceptual candidates before allocating training, validation and held-out subsets; assess available plant/site grouping. | Planned |
+| DA03 | Perceptual candidate search | 10,333 representatives; 2,829 candidate pairs, 100 cross-label pairs, zero exact-duplicate metadata conflicts. DCT pHash, Hamming threshold 4; see [DA03](dataset_audit_DA03.md), commit 3c788fd. | Recorded |
+| DA04 | Experimental partitioning | Analyse candidate-graph components and review mixed-label examples before freezing group-aware partitions. | In progress |
 
 ## Evidence retention
 
