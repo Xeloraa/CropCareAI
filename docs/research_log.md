@@ -22,7 +22,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 | E01.2 | Disease-only baseline | Operator-reported 15 epochs; selected epoch 15, validation accuracy 94.7301%, macro-F1 94.2368%, training loss 0.0411947, validation loss 0.2127929. [Training results](experiment_E01_training.md), commit 2c91a6b. | Training complete |
 | E01.3 | Validation diagnostics | Operator-reported checkpoint metrics reproduced; T=1.4619717; NLL 0.212793 to 0.185037; ECE 0.030074 to 0.010707 (validation fit). Scoped load fix 4d5f559. [Calibration results](experiment_E01_calibration.md), commit 89ab7cb. | Aggregate results recorded |
 | E01.4 | Class-level and selective prediction review | Uploaded JSON inspected: 1,474/1,556 correct; 82 errors; downy mildew F1 84.04%; calibrated 0.90 threshold accepts 1,345 with 1,329 correct and defers 66/82 errors. [Diagnostics](experiment_E01_diagnostics.md), commit e7fe48e. | Complete |
-| E02 | Multi-task comparison | Matched S01 MobileNetV2 with shared encoder and disease, variety, standardized age heads; loss weights 1, .2, .2 fixed for pilot; disease validation macro-F1 selection. [Training script](../experiments/e02/train_multitask.py), commit 8aaaf02. | Awaiting execution |
+| E02 | Multi-task comparison | 15 epochs complete; selected epoch 14: accuracy 95.1799%, macro-F1 94.7110%, variety accuracy 97.1722%, age MAE 2.249412 days. [Training results](experiment_E02_training.md), commit ae6a779. | Training complete |
+| E02.1 | Validation diagnostics | Reload checkpoint, compute class metrics, calibration and auxiliary baselines. [Script](../experiments/e02/validation_diagnostics.py), commit af841d1. | Awaiting execution |
 
 ## Evidence retention
 
