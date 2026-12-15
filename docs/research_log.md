@@ -36,6 +36,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | R04 | E03 checkpoint regeneration | Operator-reported recovery run completed 15 epochs; all displayed learning metrics match the original seed-42 run. Epoch 12 selected; accuracy 0.9627249357326478, macro-F1 0.9632149400593937, variety accuracy 0.9916452442159382, age MAE 1.600034080623422 days and disease loss 0.17900071996515546 exactly reproduce original reported values. Runtime and peak memory vary slightly. Regenerated checkpoint SHA-256 reported: 3aa0801e6150328c669865da93953bbf18f13331150842557af95d8742976ef1. Uploaded archive CropCare_E03_Backup.zip (75,766,133 bytes) independently verified: ZIP CRC checks pass; four required files, 15 history rows; best.pt (81,631,507 bytes) SHA-256 exactly matches regenerated digest; epoch 12 metrics match. Local download verified; saved notebook output retention unverified. | Backup verified |
 
+| V02 | Cross-artifact and validation identity audit | Fresh local inspection: E01–E04 checkpoint hashes match records; E02–E04 ZIP CRC passes; E04 logits IDs and labels exactly align with S01 validation manifest; independently recomputed metrics match. E03 full diagnostics archive pending. [Audit](validation_identity_audit.md), commit 019851d. | Complete |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
