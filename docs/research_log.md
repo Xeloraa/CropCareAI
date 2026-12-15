@@ -41,6 +41,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | V03 | Paired E02/E03 statistical comparison | Verified saved logits and S01 identity; paired group bootstrap (1269 groups, 10,000 draws, seed 42). E03 accuracy gain +1.093 pp (95% interval +0.256 to +1.951), macro-F1 +1.611 pp (+0.475 to +2.870). Validation-only, selected checkpoints. [Results](paired_validation_comparison.md), commit ff952ec. | Complete |
 
+| V04 | Repeated-seed protocol | Predeclared E02/E03 seeds 42, 43, 44; four additional runs, preserve original training settings and validation selection; report all seeds and descriptive variability. Separate outputs and integrated backup/diagnostics scripts prepared. [Protocol](repeated_seed_protocol.md), commit 6a4ebdf. | Design complete; execution pending |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
