@@ -26,7 +26,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 | E02.1 | Validation diagnostics | Operator-reported checkpoint reload: 95.1799% accuracy, 94.7110% macro-F1; T=1.318226; ECE 0.025148 to 0.008234; variety 97.1722% vs majority 68.6375%, age MAE 2.2494 vs median 7.2217 days. [Results](experiment_E02_calibration.md), commit 1f9d0a2. | Aggregate results recorded |
 | E02.2 | Class and selective prediction review | Uploaded diagnostics verified: 1481/1556 correct, downy mildew F1 89.89%, blast F1 92.54%; at .90 threshold accepts 1370 with 1349 correct. [Review](experiment_E02_diagnostics.md), commit 01cb641. | Complete |
 | E03 | Architecture comparison | 15 epochs complete; epoch 12 selected: 96.2725% accuracy, 96.3215% macro-F1, 99.1645% variety accuracy, age MAE 1.6000 days; 20,204,389 parameters. [Results](experiment_E03_training.md), commit 581427f. | Training complete |
-| E03.1 | Validation diagnostics | Reload epoch 12, assess per-class metrics, calibration and auxiliary baselines. [Script](../experiments/e03/validation_diagnostics.py), commit 86d6b87. | Awaiting execution |
+| E03.1 | Validation diagnostics | Reload epoch 12; accuracy and macro-F1 reproduced; T=1.460393; NLL .179001 to .150402; ECE .027619 to .014080; variety macro-F1 .984678. [Results](experiment_E03_calibration.md), commit 5707464. | Aggregate results recorded |
+| E04 | Frozen DINOv2 representation pilot | Train multi-task linear heads on cached ViT-S/14 embeddings; reserve test partition. | Preparing |
 
 | R02 | Checkpoint recovery | Following Kaggle working-directory loss, uploaded local best.pt independently hashed: 9,162,251 bytes; SHA-256 5d3ded00ff838a50befbc5dcf7e37bcf84a9135dd4246559380a2f54e2918f16 exactly matches E01 epoch 15. E02/E03 recovery pending. | E01 recovered |
 
