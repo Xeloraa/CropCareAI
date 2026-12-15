@@ -17,7 +17,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 | DA04.1 | Similarity graph analysis | 10,333 vertices, 2,829 edges, 8,461 components; 931 multi-image components containing 2,803 images; largest 26; 23 mixed-label components. Histogram arithmetic verified. See [DA04.1](dataset_audit_DA04_1.md), commit bfe538d. | Recorded |
 | DA04.2 | Group-aware partitioning | Seed 42, 200 allocations; 7,207 training, 1,556 validation, 1,570 test images; all ten classes represented, zero cross-partition candidate edges. Manifest checksum and class totals in [DA04.2](dataset_audit_DA04_2.md), commit fbd8b28. | Provisional split recorded |
 | DA04.3 | Candidate review and manifest freeze | Ten-pair visual review; uploaded manifest independently verified: checksum, 10,333 unique IDs, 8,461 components, zero group overlap, matching class totals. S01 frozen. See [DA04.3](dataset_audit_DA04_3.md), commit ddca1b1. | Complete |
-| E01.0 | GPU environment preflight | Confirm CUDA, software versions, S01 manifest availability and ImageNet initialization. | Next |
+| E01.0 | GPU environment configuration | Operator output: Python 3.13.16, PyTorch 2.11.0+cu130, torchvision 0.26.0+cu130, CUDA available, two Tesla T4 GPUs (14.56 GiB reported per device). | Recorded |
+| E01.1 | Training integration preflight | Single T4; verify S01 checksum, partition integrity, ImageNet V2 weights, finite forward/backward computation and parameter update using 32 training images. [Preflight script](../experiments/e01/preflight.py), commit 5b9f0c2. | Awaiting execution |
 
 ## Evidence retention
 
