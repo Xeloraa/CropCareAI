@@ -28,7 +28,7 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 | E03 | Architecture comparison | 15 epochs complete; epoch 12 selected: 96.2725% accuracy, 96.3215% macro-F1, 99.1645% variety accuracy, age MAE 1.6000 days; 20,204,389 parameters. [Results](experiment_E03_training.md), commit 581427f. | Training complete |
 | E03.1 | Validation diagnostics | Reload epoch 12; accuracy and macro-F1 reproduced; T=1.460393; NLL .179001 to .150402; ECE .027619 to .014080; variety macro-F1 .984678. [Results](experiment_E03_calibration.md), commit 5707464. | Aggregate results recorded |
 | E04 | Frozen DINOv2 representation pilot | 15 epochs complete; epoch 12 selected: accuracy 72.9434%, macro-F1 68.6787%, T=.924219, calibrated ECE .028708, variety accuracy 87.0180%, age MAE 5.2436 days. Frozen linear-head protocol underperforms fine-tuned CNNs. [Results](experiment_E04_results.md), commit 5067eb9. | Pilot and aggregate diagnostics complete |
-| R05 | E04 backup | Operator-reported archive creation; local download, archive integrity and checkpoint digest verification pending. | Archive created |
+| R05 | E04 backup and diagnostics | Uploaded archive CRC passed; seven files, 15 history rows; both checkpoint hashes match; saved logits independently reproduce accuracy, F1, NLL and Brier. [Verification](experiment_E04_archive_verification.md), commit a81fa37. Notebook retention unverified. | Backup verified |
 
 | R02 | Checkpoint recovery | Following Kaggle working-directory loss, uploaded local best.pt independently hashed: 9,162,251 bytes; SHA-256 5d3ded00ff838a50befbc5dcf7e37bcf84a9135dd4246559380a2f54e2918f16 exactly matches E01 epoch 15. E02/E03 recovery pending. | E01 recovered |
 
