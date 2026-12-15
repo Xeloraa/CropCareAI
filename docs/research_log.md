@@ -30,6 +30,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | R02 | Checkpoint recovery | Following Kaggle working-directory loss, uploaded local best.pt independently hashed: 9,162,251 bytes; SHA-256 5d3ded00ff838a50befbc5dcf7e37bcf84a9135dd4246559380a2f54e2918f16 exactly matches E01 epoch 15. E02/E03 recovery pending. | E01 recovered |
 
+| R03 | E02 checkpoint regeneration | Operator-reported seed-42 recovery run completed all 15 epochs; console metrics match original at displayed precision. Selected epoch 14 accuracy 0.9517994858611826 and macro-F1 0.9471096807399363 exactly reproduce original diagnostic metrics. Regenerated checkpoint digest and archive retention pending. | Retraining complete |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
