@@ -20,7 +20,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 | E01.0 | GPU environment configuration | Operator output: Python 3.13.16, PyTorch 2.11.0+cu130, torchvision 0.26.0+cu130, CUDA available, two Tesla T4 GPUs (14.56 GiB reported per device). | Recorded |
 | E01.1 | Training integration preflight | Operator-reported S01 checksum verification, ImageNet V2 initialization, input [32,3,224,224], output [32,10], loss 2.281918525695801; forward/backward and optimizer step passed. | Complete |
 | E01.2 | Disease-only baseline | Operator-reported 15 epochs; selected epoch 15, validation accuracy 94.7301%, macro-F1 94.2368%, training loss 0.0411947, validation loss 0.2127929. [Training results](experiment_E01_training.md), commit 2c91a6b. | Training complete |
-| E01.3 | Validation diagnostics | Reload selected checkpoint, verify validation metrics, compute class and calibration diagnostics and fit temperature using validation only. [Script](../experiments/e01/validation_diagnostics.py), commit 5184bb0. | Awaiting execution |
+| E01.3 | Validation diagnostics | Operator-reported checkpoint metrics reproduced; T=1.4619717; NLL 0.212793 to 0.185037; ECE 0.030074 to 0.010707 (validation fit). Scoped load fix 4d5f559. [Calibration results](experiment_E01_calibration.md), commit 89ab7cb. | Aggregate results recorded |
+| E01.4 | Class-level and selective prediction review | Inspect full validation diagnostics and preserve baseline outputs before matched multi-task comparison. | Next |
 
 ## Evidence retention
 
