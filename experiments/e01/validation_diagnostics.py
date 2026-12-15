@@ -27,7 +27,12 @@ assert df.groupby("group_id").split.nunique().max() == 1
 assert torch.cuda.is_available()
 device = torch.device("cuda:0")
 checkpoint_path = OUT/"best.pt"
-ck = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
+from torch.torch_version import TorchVersion
+
+# E01 checkpoint configuration contains a TorchVersion object.
+# Restrict the allowlist to this trusted, locally generated checkpoint load.
+with torch.serialization.safe_globals([TorchVersion]):
+    ck = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
 assert ck["config"]["manifest_sha256"] == EXPECTED
 assert ck["epoch"] == 15
 classes = ck["classes"]
