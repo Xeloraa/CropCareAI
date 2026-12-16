@@ -51,6 +51,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | AD04–AD05 | Sequential decision model and synthetic policy verification | Exact finite-horizon enumeration; six policies, four cost scales, 112 assertion checks passed. Bellman loss .139356 vs image-only .160000 at base costs; separate two-observation example proves myopic stopping can miss joint value. Synthetic only; AD06 empirical gate open. [Report](adaptive_sequential_decision_simulation.md), commit 1615950. | Formulation and synthetic verification complete |
 
+| AD07 | Synthetic robustness | Nine scenarios, exact enumeration with shared-latent mixture and marginal noise. Nominal policy exceeds image-only loss in seven scenarios; conservative policy stops throughout. 509 counted assertions passed. Real linked-view evaluation remains gated. [Report](adaptive_robustness.md), commit 779bad3. | Synthetic robustness complete |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
