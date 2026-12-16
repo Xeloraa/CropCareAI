@@ -67,6 +67,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | V05 | Final evaluation protocol and evidence inventory | 21 retained artifacts inventoried; four original checkpoint hashes match; E02/E03/E04 saved validation predictions rechecked. Fixed seed-42 final comparison, paired group bootstrap and unapproved pre-test lock. Ten local tests passed; no reserved-image inference. [Protocol](final_evaluation_protocol_V05.md), commit 175213a. | Prepared; replications and approval pending |
 
+| RD01 | Report architecture and mathematical derivation inventory | Ten report sections, evidence-specific claim ledger, 24 study modules. Fresh manifest/diagnostics check and paired sorted-group bootstrap rerun confirm positive intervals with slightly different endpoints. [Report outline](research_report_architecture_RD01.md), commit cb2bf84; [Mathematics inventory](mathematical_derivation_inventory_RD01.md), commit c0cc81a. | Outline and study plan complete; final evidence pending |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
