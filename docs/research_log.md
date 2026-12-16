@@ -69,6 +69,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | RD01 | Report architecture and mathematical derivation inventory | Ten report sections, evidence-specific claim ledger, 24 study modules. Fresh manifest/diagnostics check and paired sorted-group bootstrap rerun confirm positive intervals with slightly different endpoints. [Report outline](research_report_architecture_RD01.md), commit cb2bf84; [Mathematics inventory](mathematical_derivation_inventory_RD01.md), commit c0cc81a. | Outline and study plan complete; final evidence pending |
 
+| RD02 | Literature and bibliography verification | 15 scholarly works indexed, source-specific claim boundaries recorded; Kaggle competition data licence subject to rules, release permissions unresolved. Cost-sensitive feature acquisition established prior work. [Register](literature_register_RD02.md), commit b815efa. | Targeted bibliography complete; full-text and licence review pending |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
