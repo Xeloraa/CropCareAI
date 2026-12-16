@@ -101,6 +101,9 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | EX01D–E | External image admission audit | Re-upload CRC passed; conflicting exact labels and catalogue mismatch documented; 1,451 unique images fully decoded, 21 near-match pairs, 1,387 provisional singleton candidates. [Audit](external_full_decode_EX01E.md), commit 95fcef9. | Annotation and S01 overlap gate open |
 
+| EX01F | Cross-source overlap | 14,993,183 fingerprint comparisons, zero exact/near matches; annotation gate still open. | Complete screening |
+| EX03 | Exploratory external evaluation | Approved frozen folder-labelled cohort, 1,387 images, both original checkpoints evaluated. Accuracy .1161/.1911, substantial failure to transfer; results and logits audited. [Results](external_exploratory_results_EX03.md), commit 207379e. | Exploratory complete; strict annotation and linked-view gates open |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
