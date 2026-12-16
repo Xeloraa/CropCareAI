@@ -83,6 +83,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | V04 E02/43 | Replication archive verification | Uploaded six-entry archive CRC and checkpoint digest match; V04A verifies all three available runs with zero errors, aligned validation logits reproduce metrics. E02/43 F1 .953057, accepted accuracy 1352/1370. [Verification](replication_E02_seed43_verification.md), commit 262925a. | Verified; three runs pending |
 
+| V04 final | Six-run archive audit | All six archives verified by retained V04A collector; zero errors/missing; E03 mean F1 .964154 vs E02 .950295. [Final audit](replication_V04_final_verification.md), commit 8e74830. | Complete; V05 locked |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
