@@ -1,0 +1,14 @@
+{
+  "protocol": "V05",
+  "manifest_sha256": "404fc56edd73486ebbc66860e0ba9bae1c533f40c56903ad4ce6ed99ed2c4bf4",
+  "approved": false,
+  "test_not_previously_evaluated": null,
+  "replication_artifact_sha256": {
+    "E02:43": "c83cee979d3699e5be30a212bcfa8a9c6718a6f27302bd6321bce922ae9505f2",
+    "E02:44": "577bb50a3de2912d8fc83bf954154cd9e2a8f5fe148cbb52cde129ab5b828444",
+    "E03:43": "c0d6da83ee6e232148da37ce4a51ba648ce9fb558563fcc29c2b3cc7bb0bdf19",
+    "E03:44": "a695d6cd1bacc81cf6b8cd69f67cc0c2b9b11c89e592179ee062df2291ac5e07"
+  },
+  "primary_configuration": "E03",
+  "validation_only_rationale": "E03 is the proposed primary accuracy-oriented configuration: higher validation macro-F1 and coverage in all three paired seeds, similar mean accepted accuracy. E02 remains the resource-constrained alternative because of its smaller model and measured CPU latency. Keep original seed-42 checkpoints and temperatures for both models; no test-based selection."
+}
