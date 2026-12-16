@@ -71,6 +71,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | RD02 | Literature and bibliography verification | 15 scholarly works indexed, source-specific claim boundaries recorded; Kaggle competition data licence subject to rules, release permissions unresolved. Cost-sensitive feature acquisition established prior work. [Register](literature_register_RD02.md), commit b815efa. | Targeted bibliography complete; full-text and licence review pending |
 
+| RD03 | Mathematical methodology | Working chapter derived from DA04 and actual E01–E04 training scripts, diagnostic procedures, V03/RD01 and AD01–AD08 records; equations, protocol distinctions and evidence boundaries documented. [Methods](mathematical_methodology_RD03.md), commit a4c3253. | Draft complete; methods and student review pending |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
