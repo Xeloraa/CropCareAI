@@ -85,6 +85,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | V04 final | Six-run archive audit | All six archives verified by retained V04A collector; zero errors/missing; E03 mean F1 .964154 vs E02 .950295. [Final audit](replication_V04_final_verification.md), commit 8e74830. | Complete; V05 locked |
 
+| V05A–B | Pre-test readiness and candidate decision | Six archive hashes and CRCs rechecked, ten evaluator tests passed, saved-validation rehearsal and 10,000 group bootstrap draws completed. E03 proposed primary, E02 efficient alternative; unapproved draft lock rejects execution. [Review](final_evaluation_readiness_V05AB.md), commit da4e562. | Review/attestation required; no test inference |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
