@@ -79,6 +79,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | RD06 | Interim manuscript assembly | 11-page compiled and rendered LaTeX manuscript with seven figures, 15 references and evidence appendix; PDF/source package hashes recorded. No new inference or completed independent evaluation. [Assembly](interim_manuscript_RD06.md), commit 7f8701a. | Draft assembly complete; empirical and student review gates open |
 
+| V04A | Replication execution readiness | Original seed-42 archives verified; four new runs missing. Kaggle preflight and archive audit utility prepared, eight local tests pass. GPU/data access required; no test approval. [Readiness](replication_readiness_V04A.md), commit 24aafa8. | Operator GPU preflight pending |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
