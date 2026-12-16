@@ -55,6 +55,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | AD08 | Linked-view admission validator and empirical protocol | Local implementation, 18/18 synthetic unit tests pass; S01 correctly fails linked-view schema. Structural checks do not certify identity or licensing. Proposed locked-policy evaluation and paired specimen-level analysis. [Protocol](adaptive_empirical_protocol.md), commit d827b8c. | Validator and protocol complete; empirical data pending |
 
+| AP01 | Calibrated model application integration | Existing FastAPI/UI recovered; digest-bound E02/E03 ZIP loading, strict checkpoint reconstruction, temperature scaling and abstention. Local CPU tests 15/15, including both trained checkpoints via API. Source ZIP delivered in conversation, repository merge and browser tests pending. [Record](application_integration_AP01.md), commit 5ca7941. | Local integration tested |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
