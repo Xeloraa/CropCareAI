@@ -1,0 +1,17 @@
+# RD04 — Experimental results and figures (working chapter)
+16 December 2026. Fresh local execution of build_figures.py against the frozen S01 manifest, E01 aggregate diagnostics, E02/E03 diagnostics archives, E04 backup, AD01/02/05/07 JSON and AP02 raw timing data. Three diagnostic ZIP CRC checks pass; S01 digest, 1556 unique validation IDs, labels and finite logits verified. E02/E03/E04 accuracy, macro-F1 and confusion matrices independently reproduce archived results. E01 per-image logits not retained here; E01 metrics are aggregate records. No new inference, training or test access.
+
+| Model | Selected epoch | Validation accuracy (%) | Macro-F1 (%) | Calibrated NLL | Calibrated ECE |
+|---|---:|---:|---:|---:|---:|
+| E01 | 15 | 94.7301 | 94.2368 | .185037 | .010707 |
+| E02 | 14 | 95.1799 | 94.7110 | .171522 | .008234 |
+| E03 | 12 | 96.2725 | 96.3215 | .150402 | .014080 |
+| E04 | 12 | 72.9434 | 68.6787 | .776964 | .028708 |
+
+E04 uses frozen features and a different training protocol. No general CNN/transformer superiority claim. E02/E03 paired outcomes reproduce 1469 both correct, 12 E02 only, 29 E03 only, 46 both wrong. V03 accuracy difference +1.093 pp and macro-F1 +1.611 pp; recorded 95% group-bootstrap intervals [.256,1.951] and [.475,2.870] pp. RD01 sorted-group rerun differs slightly, [.259,1.936] and [.516,2.852]; no new bootstrap in RD04. Validation-selected checkpoints and calibration reuse preclude independent confirmation.
+
+Fresh calibrated selective counts at .90: E02 1370 accepted/1349 correct; E03 1450/1428; E04 493/487. E02/E03/E04 coverage 88.05/93.19/31.68%, accepted accuracy 98.47/98.48/98.78%. Confidence-ranked curves use stable sort after sorting image IDs. Auxiliary and probability quality metrics read from recorded diagnostics; no independent recalculation of auxiliary outputs in RD04.
+
+AD01 E03 correct/wrong accepted 1428/22 image-only vs 1450/33 adaptive metadata; no consistent benefit. AD02 tempered fusion improves overall correctness by two images each but not matched-coverage accuracy, NLL or AURC. AD05 synthetic Bellman loss .139356 vs .160000 image-only at base cost, equal to myopic; AD07 nominal exceeds image-only in seven of nine synthetic scenarios. Conservative policy stops everywhere. These assumed channels/costs do not establish field effectiveness. AP02 raw timing medians verified, one thread 23.486/120.907 ms, two threads 25.966/106.579 ms E02/E03. Local CPU benchmark on synthetic inputs only.
+
+Seven figures generated from retained records: model comparison, per-class F1, risk-coverage, metadata accepted/deferred outcomes, synthetic cost sensitivity, synthetic excess-loss heatmap, CPU latency. PNG and editable SVG versions, chapter, numerical CSV, figure generation script and verification output packaged locally in CropCare_RD04_Results_and_Figures.zip (18 entries, 481579 bytes, CRC pass, SHA-256 90265cbfcb1a6a86321ddd4a6abbe26f992a02986df95f02326384c6ffaf8221). Figures inspected via contact sheet; increased heatmap label precision to distinguish small positive difference. Package not synced to repo; this results summary is committed separately. Original inputs not bundled. Remaining V04 replications, V05 reserved test, external dataset and real linked-view evaluation remain unexecuted. Next RD05 scientific discussion and limitations; user authorship/understanding review before submission.
