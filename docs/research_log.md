@@ -63,6 +63,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | AP04 | Source preservation and repository synchronisation | 50-file source snapshot, SHA-256/Git blob manifest; seven exact application files committed and read back; 43 remaining preserved locally. Dry-run/copy/conflict tests passed. [Report](application_source_sync_AP04.md), commit 9395ae3. | Partial repository sync; complete local snapshot |
 
+| EX01 | External validation preparation | RiceLeafBD v1 licence and taxonomy confirmed; DNS blocks acquisition. Local evaluator, overlap screening and review gate implemented; 9/9 unit tests pass. Actual external scoring pending. [Report](external_evaluation_EX01.md), commit f1d3217. | Protocol and software ready; source files pending |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
