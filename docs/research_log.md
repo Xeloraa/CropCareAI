@@ -45,6 +45,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | AD01 | Offline adaptive metadata pilot | Executed on aligned E02/E03 validation logits and train-only joint age/variety likelihoods. E03 adaptive coverage 95.31% vs 93.19%, accepted accuracy 97.77% vs 98.48%, NLL worsens. Reject naive fusion for deployment; linked-photo data remains unresolved. [Results](adaptive_metadata_pilot.md), commit d542f4d. | Exploratory pilot complete |
 
+| AD02 | Cross-fitted tempered metadata fusion | Five group folds, fit temperature and likelihood weight outside evaluation fold. Both models gain two correct classifications, but matched-coverage accuracy unchanged and NLL/AURC worsen versus image-only. No consistent utility gain. [Results](adaptive_tempered_fusion.md), commit b13dc8e. | Exploratory experiment complete |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
