@@ -61,6 +61,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | AP03 | Browser verification | Chromium via actual FastAPI TestClient bridge; E02/E03 workflows and missing-model check pass; 15 regression tests pass. Stale response and invalid upload fixes; source archive retained. Direct HTTP and device tests pending. [Report](application_browser_verification_AP03.md), commit 99ee280. | Local browser verification complete |
 
+| AP04 | Source preservation and repository synchronisation | 50-file source snapshot, SHA-256/Git blob manifest; seven exact application files committed and read back; 43 remaining preserved locally. Dry-run/copy/conflict tests passed. [Report](application_source_sync_AP04.md), commit 9395ae3. | Partial repository sync; complete local snapshot |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
