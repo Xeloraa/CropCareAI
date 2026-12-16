@@ -96,6 +96,9 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | RD09 | Manuscript reconstruction | Four-paper editorial comparison, conventional academic structure, six new vector figures, verified evidence retained; RD08 immutable. [Record](manuscript_reconstruction_RD09.md), commit a83cb5b. | Working manuscript reconstructed; empirical and student review gates open |
 
+| EX01C–EX02A | External decoder compatibility and descriptive case-mix reference | Source dimensions checked, 11 tests passed; existing held-out logits standardised to four-class target prevalence without tuning. [Record](external_preparation_EX01C_EX02A_AD09.md), commit 232b4c7. | External images required |
+| AD09 | Linked-view acquisition review | Repeat-view source documented, physical linkage and acquisition labels unverified; no empirical scores. | Metadata required |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
