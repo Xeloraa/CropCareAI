@@ -65,6 +65,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | EX01 | External validation preparation | RiceLeafBD v1 licence and taxonomy confirmed; DNS blocks acquisition. Local evaluator, overlap screening and review gate implemented; 9/9 unit tests pass. Actual external scoring pending. [Report](external_evaluation_EX01.md), commit f1d3217. | Protocol and software ready; source files pending |
 
+| V05 | Final evaluation protocol and evidence inventory | 21 retained artifacts inventoried; four original checkpoint hashes match; E02/E03/E04 saved validation predictions rechecked. Fixed seed-42 final comparison, paired group bootstrap and unapproved pre-test lock. Ten local tests passed; no reserved-image inference. [Protocol](final_evaluation_protocol_V05.md), commit 175213a. | Prepared; replications and approval pending |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
