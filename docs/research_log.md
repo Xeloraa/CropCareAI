@@ -75,6 +75,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | RD04 | Results chapter and scientific figures | Fresh ID-aligned E02–E04 metric checks; seven figures from retained artifacts in PNG/SVG, reproducible script and numerical table. No test inference. [Results](experimental_results_RD04.md), commit afe9309. | Working results draft complete; independent evaluation pending |
 
+| RD05 | Scientific discussion and limitations | Source-grounded working discussion; algebraic metadata cost sensitivity from recorded accepted/error/query counts, not new inference; threats to validity and prioritised empirical gates documented. [Discussion](scientific_discussion_RD05.md), commit 02b49c5. | Draft complete; independent results and student review pending |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
