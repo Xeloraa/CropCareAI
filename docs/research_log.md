@@ -49,6 +49,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | AD03 | Linked-observation dataset audit | BanglaRiceLeaf repeat capture documented but identity mapping/access unresolved; Paddy Doctor RGB/IR pairing unverified; RiceLeafBD v1 CC BY 4.0 external candidate. Fresh S01 schema audit confirms no specimen ID. Admission requirements defined. [Audit](adaptive_linked_observation_audit.md), commit 6be9b6e. | Audit complete; acquisition gate open |
 
+| AD04–AD05 | Sequential decision model and synthetic policy verification | Exact finite-horizon enumeration; six policies, four cost scales, 112 assertion checks passed. Bellman loss .139356 vs image-only .160000 at base costs; separate two-observation example proves myopic stopping can miss joint value. Synthetic only; AD06 empirical gate open. [Report](adaptive_sequential_decision_simulation.md), commit 1615950. | Formulation and synthetic verification complete |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
