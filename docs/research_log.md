@@ -81,6 +81,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | V04A | Replication execution readiness | Original seed-42 archives verified; four new runs missing. Kaggle preflight and archive audit utility prepared, eight local tests pass. GPU/data access required; no test approval. [Readiness](replication_readiness_V04A.md), commit 24aafa8. | Operator GPU preflight pending |
 
+| V04 E02/43 | Replication archive verification | Uploaded six-entry archive CRC and checkpoint digest match; V04A verifies all three available runs with zero errors, aligned validation logits reproduce metrics. E02/43 F1 .953057, accepted accuracy 1352/1370. [Verification](replication_E02_seed43_verification.md), commit 262925a. | Verified; three runs pending |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
