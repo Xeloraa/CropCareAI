@@ -59,6 +59,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | AP02 | CPU efficiency benchmark | Actual E02/E03 checkpoints, four CPU/thread configurations with 30 timed pairs each. Single-thread forward median 23.49 vs 120.91 ms; parameters 2.251M vs 20.204M. Local synthetic inputs, not mobile benchmark. [Results](application_cpu_benchmark_AP02.md), commit 354bbe2. | Local benchmark complete |
 
+| AP03 | Browser verification | Chromium via actual FastAPI TestClient bridge; E02/E03 workflows and missing-model check pass; 15 regression tests pass. Stale response and invalid upload fixes; source archive retained. Direct HTTP and device tests pending. [Report](application_browser_verification_AP03.md), commit 99ee280. | Local browser verification complete |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
