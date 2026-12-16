@@ -91,6 +91,9 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | V05D–E | Held-out evaluation and recovery audit | Successful console and recovery JSON exactly agree; saved logits match S01; all disease and auxiliary metrics plus 10,000 paired group bootstrap draws reproduced. E03 minus E02 macro-F1 +1.124 pp (95% interval +0.130 to +2.164). [Audit](final_evaluation_V05E_verified.md), commit f45f694. | Complete; external and linked-view gates open |
 
+| RD07 | Verified results integration | V04/V05 numerical inputs checked; three new reproducible figures and held-out summary. | Complete |
+| RD08 | Manuscript revision | 13-page LaTeX working draft, 10 figures, 15 existing references, rendered and reviewed. [Record](manuscript_update_RD07_RD08.md), commit f24a711. | Draft complete; empirical and student review gates open |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
