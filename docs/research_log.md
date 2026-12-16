@@ -89,6 +89,8 @@ This log indexes the development of CropCare AI V2. Each entry records the resea
 
 | V05C | Approval and execution handoff | Operator authorised proceeding; record review found no prior reserved test evaluation. Approved lock committed; four archive digests, original checkpoints, exact evaluator sources and ten tests rechecked. Single-cell launcher prepared. [Handoff](final_evaluation_execution_V05C.md), commit 7d7675c. | Approved; GPU inference pending |
 
+| V05D–E | Held-out evaluation and recovery audit | Successful console and recovery JSON exactly agree; saved logits match S01; all disease and auxiliary metrics plus 10,000 paired group bootstrap draws reproduced. E03 minus E02 macro-F1 +1.124 pp (95% interval +0.130 to +2.164). [Audit](final_evaluation_V05E_verified.md), commit f45f694. | Complete; external and linked-view gates open |
+
 ## Evidence retention
 
 Retain experiment configuration, code revision, dataset provenance, split manifests, environment details, raw aggregate output, metrics, plots and interpretation. Record decisions and revisions chronologically. Keep source datasets and sensitive observations in the authorised computing environment. Preserve the distinction between operator-reported results, historical verification, fresh repository verification and planned experiments.
