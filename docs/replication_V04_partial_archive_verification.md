@@ -1,0 +1,11 @@
+# V04 — Partial replication archive verification (16 December 2026)
+
+Inspected three uploaded archives directly. All six entries per archive passed ZIP CRC; checkpoint SHA-256 matches the operator console and diagnostics. Frozen S01 manifest independently hashed to 404fc56edd73486ebbc66860e0ba9bae1c533f40c56903ad4ce6ed99ed2c4bf4. All 15 history epochs present; selected epoch is first maximum validation macro-F1. For all three archives, every shared configuration field agrees with its retained seed42 configuration except the intended seed. The stored 1556 x 10 finite logit arrays have unique validation IDs exactly matching S01 and labels matching the manifest in ID order. Recomputed accuracy, macro-F1, confusion matrix, pre/post-temperature NLL, Brier and 15-bin ECE agree with saved diagnostics. No new image inference, auxiliary-head recalculation or test scoring performed.
+
+| Run | Archive SHA-256 | Checkpoint SHA-256 | Epoch | Accuracy | Macro-F1 | Accepted at .90 | Correct accepted |
+|---|---|---|---:|---:|---:|---:|---:|
+| E02/44 | 577bb50a3de2912d8fc83bf954154cd9e2a8f5fe148cbb52cde129ab5b828444 | 7a0aae465e73081f84f32fb4fc71934e6921c6a31ce8bb4e3d7ae211ac23670c | 15 | .9588688946015425 | .9507194511818909 | 1402 | 1385 |
+| E03/43 | c0d6da83ee6e232148da37ce4a51ba648ce9fb558563fcc29c2b3cc7bb0bdf19 | 60745bc24a7b35a28b258419dfbba0b170a6f8d3b62bd81b76cd1c49759ea86e | 13 | .967866323907455 | .9630466425284773 | 1446 | 1426 |
+| E02/43 duplicate | c83cee979d3699e5be30a212bcfa8a9c6718a6f27302bd6321bce922ae9505f2 | 18ffc62044b32e840242d5f41bc0a2a33d86c26bbab258d91ff2cd2fb05a8a81 | 15 | .9582262210796915 | .9530566001528656 | 1370 | 1352 |
+
+The E02/43 duplicate matches the previous archive digest. E03/44 was not included in this upload and is absent from the local directory; its console results remain operator-reported only. Counting the previously verified original seed42 archives, five of six runs have archive evidence checked. Full V04 aggregation and V05 approval remain pending E03/44 archive. The consistency checks establish agreement of retained artefacts, not independent retraining.
