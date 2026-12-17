@@ -1,59 +1,63 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/rice-dark.svg">
-  <img alt="CropCare AI. A botanical drawing of a rice plant beside two schematic views of a rice leaf." src="docs/figures/rice-light.svg" width="880">
-</picture>
-
 # CropCare AI
 
-What should a rice disease classifier do when one photograph isn't enough?
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/field-dark.png">
+  <img alt="Pixel-art landscape of rice fields, an irrigation channel and distant mountains." src="docs/figures/field-light.png" width="912">
+</picture>
 
-CropCare investigates whether a second photograph can help resolve an uncertain diagnosis, and when it is better to stop and leave a case unresolved. The problem is not just classifying a leaf correctly; it is deciding how much evidence is enough.
+CropCare AI is a study of rice disease classification and sequential observation. The original task was to identify a disease from a photograph of a rice leaf. The present work considers a further question: whether an additional photograph can improve a diagnosis when the evidence in the first is insufficient.
 
-[Research notes](docs/README.md) · [Methods](docs/mathematical_methodology_RD03.md) · [Experiments](docs/experimental_results_RD04.md) · [Application](docs/application_source_sync_AP04.md)
+The proposed method uses calibrated class probabilities and the expected value of an additional observation to decide whether to classify, request another photograph or defer.
+
+[Methods](docs/mathematical_methodology_RD03.md) · [Research log](docs/research_log.md) · [Experimental records](docs/README.md)
 
 ## Experiments
 
-Four model configurations were trained and evaluated on the Paddy Doctor benchmark. The dataset contains 10,333 images. To reduce leakage, visually similar images were grouped before splitting them into training (7,207), validation (1,556) and test (1,570) sets.
+The experiments use 10,333 labelled images from the Paddy Doctor dataset, divided into training, validation and test sets of 7,207, 1,556 and 1,570 images. Visually similar images were grouped before partitioning to reduce leakage.
 
 | Model | Validation accuracy | Macro-F1 |
 | --- | ---: | ---: |
-| MobileNetV2 | 94.73% | 94.24% |
-| MobileNetV2, multi-task | 95.18% | 94.71% |
-| EfficientNetV2-S, multi-task | 96.27% | 96.32% |
-| DINOv2, frozen features | 72.94% | 68.68% |
+| E01 — MobileNetV2 | 94.73% | 94.24% |
+| E02 — MobileNetV2, multi-task | 95.18% | 94.71% |
+| E03 — EfficientNetV2-S, multi-task | 96.27% | 96.32% |
+| E04 — DINOv2, frozen features | 72.94% | 68.68% |
 
-Results above are from selected seed-42 validation checkpoints. DINOv2 uses a different training protocol.
+These figures are from the selected seed-42 validation checkpoints. E04 follows a different training protocol. E02 and E03 were also evaluated across three training seeds.
 
-On the reserved test set, the two multi-task models correctly classified 1,496 and 1,513 of 1,570 images respectively. EfficientNetV2-S improved macro-F1 by 1.12 percentage points (95% group-bootstrap interval: 0.13–2.16), but its accepted predictions were less accurate at the fixed confidence threshold.
+On the reserved test partition, E02 and E03 correctly classified 1,496 and 1,513 of 1,570 images, respectively. The difference in macro-F1 was 1.12 percentage points (95% group-bootstrap interval: 0.13–2.16). E03 gave higher coverage at the fixed confidence threshold, although the accuracy of its accepted predictions and its calibrated negative log-likelihood were worse.
 
-The external results were considerably worse. On an exploratory RiceLeafBD cohort, with provisional folder labels and all ten output classes retained, accuracy fell to 11.61% and 19.11%, below the 35.04% majority-label baseline. A model that performs well on its original dataset is not necessarily reliable on unfamiliar photographs.
+[Partition audit](docs/dataset_audit_DA04_3.md) · [Validation](docs/experimental_results_RD04.md) · [Replication](docs/replication_V04_final_verification.md) · [Test](docs/final_evaluation_V05E_verified.md)
 
-[Dataset audit](docs/dataset_audit_DA04_3.md) · [Repeated seeds](docs/replication_V04_final_verification.md) · [Test results](docs/final_evaluation_V05E_verified.md) · [External results](docs/external_exploratory_results_EX03.md)
+## External evaluation
 
-## A second observation
+The two multi-task models were evaluated on an exploratory RiceLeafBD cohort with provisional folder labels. With all ten output classes retained, accuracy was 11.61% for E02 and 19.11% for E03. Both fell below the majority-label baseline of 35.04%.
 
-The proposed sequential method considers three choices: report a prediction, request another photograph, or defer. It uses the expected value of additional evidence against the cost of collecting it.
+The discrepancy between the internal and external results remains unresolved. A second external dataset, BanglaRiceLeaf, has been screened; its evaluation protocol is recorded separately.
 
-The mathematical framework and simulations are complete enough to study these decisions. Testing whether the method actually helps on real plants requires photographs with verified specimen identities. The current datasets do not establish those links. This is the main open research question, not a demonstrated result.
+[External results](docs/external_exploratory_results_EX03.md) · [BanglaRiceLeaf protocol](docs/banglariceleaf_external_protocol_EX04.md)
 
-A second external dataset, BanglaRiceLeaf, has been screened for a separate evaluation; the repository records its pre-inference protocol, not results.
+## Sequential observation
 
-[Sequential method](docs/adaptive_sequential_decision_simulation.md) · [Linked-view protocol](docs/adaptive_empirical_protocol.md) · [BanglaRiceLeaf](docs/banglariceleaf_external_protocol_EX04.md)
+The decision to obtain another observation is formulated as a cost-sensitive problem. At each step, the proposed policy may accept a classification, acquire further evidence or abstain. The cost of acquisition is weighed against the expected reduction in diagnostic loss.
 
-## Files
+The framework has been studied mathematically and through simulation. Its empirical evaluation requires independently acquired photographs of the same physical specimen. The available datasets do not yet establish the necessary specimen links; consequently, the benefit of sequential acquisition on real plants remains unverified.
+
+[Decision model](docs/adaptive_sequential_decision_simulation.md) · [Empirical protocol](docs/adaptive_empirical_protocol.md)
+
+## Repository
 
 | Directory | Contents |
 | --- | --- |
-| [CropCare_AI_2/](CropCare_AI_2/) | Original training code and data checks |
-| [experiments/](experiments/) | Model experiments, replications and evaluation locks |
-| [application/ap03/](application/ap03/) | Partial source of the research application |
-| [docs/](docs/README.md) | Methods, results, protocols and manuscript notes |
+| [CropCare_AI_2/](CropCare_AI_2/) | Original training implementation and data checks |
+| [experiments/](experiments/) | Training, replication and evaluation |
+| [application/ap03/](application/ap03/) | Research application source (partial) |
+| [docs/](docs/README.md) | Derivations, experimental records and manuscript notes |
 
-The working manuscript is described in [RD09](docs/manuscript_reconstruction_RD09.md). Model weights, datasets and several recovery packages are kept separately; the application directory is not a complete runnable distribution.
+The manuscript is currently a working draft. See the [manuscript record](docs/manuscript_reconstruction_RD09.md).
 
 ## Reproduction
 
-Obtain [Paddy Doctor](https://www.kaggle.com/competitions/paddy-disease-classification/data) under its applicable terms. Place `train.csv` and the `train_images/<label>/` directories in `CropCare_AI_2/data/`.
+Obtain [Paddy Doctor](https://www.kaggle.com/competitions/paddy-disease-classification/data) separately under its applicable terms. The original implementation expects `train.csv` and `train_images/<label>/` under `CropCare_AI_2/data/`.
 
 ```sh
 cd CropCare_AI_2
@@ -62,8 +66,8 @@ python dataset_audit.py data --out dataset_audit.json
 python -m pytest tests/test_dataset_audit.py
 ```
 
-For the synthetic smoke test, use `PYTHONPATH=. python tests/smoke_train.py` (POSIX; set the equivalent environment variable on Windows). Later experiments require the frozen S01 manifest and their recorded environments. See the [documentation index](docs/README.md) for the audit trail.
+The original smoke test can be run with `PYTHONPATH=. python tests/smoke_train.py` on POSIX systems (set the equivalent environment variable on Windows). Later experiments require the frozen S01 manifest, retained evaluation artifacts and the recorded software environments. Datasets and weights are not included. The application source here is not yet a complete runnable distribution.
 
-CropCare is a research prototype, not a validated field diagnostic system.
+Research prototype; not validated for field diagnosis.
 
-<sub>Plate 01 · Oryza sativa · <a href="docs/figures/draw.cjs">Vector drawing source</a></sub>
+<sub>Rice-field illustration · <a href="docs/figures/draw_field.py">Drawing source</a></sub>
